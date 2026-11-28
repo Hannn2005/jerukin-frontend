@@ -12,7 +12,6 @@ import {
     Loader2,
     Leaf
 } from "lucide-react"
-import Footer from "../components/Footer"
 
 function HistoryPage() {
     const [data, setData] = useState([])
@@ -175,12 +174,12 @@ function HistoryPage() {
                 {!loading && !error && data.length === 0 && (
                     <div className="bg-white border border-orange-100 rounded-3xl p-12 text-center shadow-sm">
 
-                        <div className="bg-orange-100 text-orange-500 w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <div className="bg-orange-500 text-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
                             <Citrus size={40} />
                         </div>
 
                         <h2 className="text-2xl font-bold">
-                            No History Yet
+                            Belum ada history
                         </h2>
 
                         <p className="text-gray-400 mt-3 max-w-sm mx-auto">
@@ -308,8 +307,6 @@ function HistoryPage() {
                 )}
 
             </main>
-
-          <Footer/>
         </div>
     )
 }
