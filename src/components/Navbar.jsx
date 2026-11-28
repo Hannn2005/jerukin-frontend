@@ -26,7 +26,7 @@ function Navbar() {
                             Jerukin
                         </h1>
                         <p className="text-xs text-gray-400">
-                            Orange Quality Classification
+                            Klasifkasi Kualitas Jeruk
                         </p>
                     </div>
                 </Link>
