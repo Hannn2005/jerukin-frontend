@@ -181,11 +181,7 @@ function HistoryPage() {
                         <h2 className="text-2xl font-bold">
                             Belum ada history
                         </h2>
-
-                        <p className="text-gray-400 mt-3 max-w-sm mx-auto">
-                            You haven't analyzed any oranges yet.
-                            Upload your first image to get started!
-                        </p>
+                        
                     </div>
                 )}
 
